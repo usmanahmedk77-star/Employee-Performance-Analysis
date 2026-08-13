@@ -1,0 +1,6 @@
+Column,DataType,MissingValues,UniqueValues
+Experience,int64,0,21
+WorkingHours,float64,0,122
+TrainingHours,float64,0,121
+ProjectsCompleted,int64,0,16
+PerformanceScore,float64,0,120
